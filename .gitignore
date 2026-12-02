@@ -1,0 +1,9 @@
+# Advent of Code inputs are personal and copyrighted by AoC
+input.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+.venv/
+venv/
