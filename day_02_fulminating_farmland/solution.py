@@ -11,5 +11,5 @@ def sum_distances(distances):
 
     return ans
 
-print("Parte 1:", sum_distances(distances))
-print("Parte 2:", sum_distances(sorted(distances, reverse=True)))
+print("Part 1:", sum_distances(distances))
+print("Part 2:", sum_distances(sorted(distances, reverse=True)))
