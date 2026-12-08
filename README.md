@@ -8,6 +8,8 @@ My solutions for [Advent of Code 2026](https://adventofcode.com/2026), written i
 |-----|-------|----------|
 | 01 | Dusty Shed | [solution.py](day_01_dusty_shed/solution.py) |
 | 02 | Fulminating Farmland | [solution.py](day_02_fulminating_farmland/solution.py) |
+| 03 | Foggy Forest | [solution.py](day_03_foggy_forest/solution.py) · [optimized](day_03_foggy_forest/solution_optimized.py) |
+| 04 | Perilous Pier | [solution.py](day_04_perilous_pier/solution.py) · [optimized](day_04_perilous_pier/solution_optimized.py) |
 
 ## Notes
 
