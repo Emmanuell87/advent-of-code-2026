@@ -11,6 +11,7 @@ My solutions for [Advent of Code 2026](https://adventofcode.com/2026), written i
 | 03 | Foggy Forest | [solution.py](day_03_foggy_forest/solution.py) · [optimized](day_03_foggy_forest/solution_optimized.py) |
 | 04 | Perilous Pier | [solution.py](day_04_perilous_pier/solution.py) · [optimized](day_04_perilous_pier/solution_optimized.py) |
 | 05 | Rhythmic Factory | [solution.py](day_05_rhythmic_factory/solution.py) |
+| 06 | Obscured Airfield | [solution.py](day_06_obscured_airfield/solution.py) |
 
 ## Notes
 
