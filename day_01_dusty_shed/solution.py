@@ -2,11 +2,11 @@ import sys
 from collections import Counter
 from math import prod
 
-conteo = Counter(map(int, sys.stdin.buffer.read().split()))
-ordenados = conteo.most_common()
+counts = Counter(map(int, sys.stdin.buffer.read().split()))
+ranked = counts.most_common()
 
-parte_1 = prod(id_ for id_, _ in ordenados[:3])
-parte_2 = prod(id_ for id_, _ in ordenados[-3:])
+part1 = prod(id_ for id_, _ in ranked[:3])
+part2 = prod(id_ for id_, _ in ranked[-3:])
 
-print("Part 1:", parte_1)
-print("Part 2:", parte_2)
+print("Part 1:", part1)
+print("Part 2:", part2)
