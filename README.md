@@ -10,6 +10,7 @@ My solutions for [Advent of Code 2026](https://adventofcode.com/2026), written i
 | 02 | Fulminating Farmland | [solution.py](day_02_fulminating_farmland/solution.py) |
 | 03 | Foggy Forest | [solution.py](day_03_foggy_forest/solution.py) · [optimized](day_03_foggy_forest/solution_optimized.py) |
 | 04 | Perilous Pier | [solution.py](day_04_perilous_pier/solution.py) · [optimized](day_04_perilous_pier/solution_optimized.py) |
+| 05 | Rhythmic Factory | [solution.py](day_05_rhythmic_factory/solution.py) |
 
 ## Notes
 
