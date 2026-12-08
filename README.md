@@ -12,6 +12,7 @@ My solutions for [Advent of Code 2026](https://adventofcode.com/2026), written i
 | 04 | Perilous Pier | [solution.py](day_04_perilous_pier/solution.py) · [optimized](day_04_perilous_pier/solution_optimized.py) |
 | 05 | Rhythmic Factory | [solution.py](day_05_rhythmic_factory/solution.py) |
 | 06 | Obscured Airfield | [solution.py](day_06_obscured_airfield/solution.py) |
+| 07 | Lava Flows | [using SymPy](day_07_lava_flows/solution_sympy.py) · [Gaussian elimination](day_07_lava_flows/solution_gaussian.py) |
 
 ## Notes
 
