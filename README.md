@@ -16,6 +16,7 @@ My solutions for [Advent of Code 2026](https://adventofcode.com/2026), written i
 | 08 | Word Pass | [solution.py](day_08_word_pass/solution.py) · [optimized](day_08_word_pass/solution_optimized.py) |
 | 09 | Peaceful Parlor | [solution.py](day_09_peaceful_parlor/solution.py) |
 | 10 | Icy Expanse | [solution.py](day_10_icy_expance/solution.py) |
+| 11 | Sprawling Warehouse | [solution.py](day_11_sprawling_warehouse/solution.py) · [optimized](day_11_sprawling_warehouse/solution_optimized.py) |
 
 ## Notes
 
