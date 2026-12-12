@@ -15,6 +15,7 @@ My solutions for [Advent of Code 2026](https://adventofcode.com/2026), written i
 | 07 | Lava Flows | [using SymPy](day_07_lava_flows/solution_sympy.py) · [Gaussian elimination](day_07_lava_flows/solution_gaussian.py) |
 | 08 | Word Pass | [solution.py](day_08_word_pass/solution.py) · [optimized](day_08_word_pass/solution_optimized.py) |
 | 09 | Peaceful Parlor | [solution.py](day_09_peaceful_parlor/solution.py) |
+| 10 | Icy Expanse | [solution.py](day_10_icy_expance/solution.py) |
 
 ## Notes
 
