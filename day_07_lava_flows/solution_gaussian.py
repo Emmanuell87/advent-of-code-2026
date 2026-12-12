@@ -3,7 +3,6 @@ from fractions import Fraction
 
 
 def read_equations(lines):
-    # an equation (terms, (x, y)) means: sum of coefficient * name = constant
     equations = []
     for line in lines:
         words = line.split()
@@ -33,7 +32,6 @@ def substitute(terms, constant, table):
 
 
 def build_table(equations):
-    # table[name] = (row, (x, y)) means: name = sum of the row + constant
     table = {}
     for terms, constant in equations:
         terms, constant = substitute(terms, constant, table)
@@ -47,7 +45,6 @@ def build_table(equations):
 table = build_table(read_equations(sys.stdin.read().splitlines()))
 
 for part, location in enumerate(("SHOVEL", "X"), start=1):
-    # the query is the equation "location = 0", so the value comes back negated
     terms, (x, y) = substitute({location: 1}, (0, 0), table)
     if not terms:
         print(f"Part {part}: {-x},{-y}")

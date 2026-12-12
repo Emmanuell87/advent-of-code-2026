@@ -17,14 +17,12 @@ for r in range(R):
         if not is_tree(r, c):
             continue
 
-        # Part 1
         for c2 in range(c + 1, C):
             if is_tree(r, c2):
                 d = c2 - c
                 if is_tree(r + d, c) and is_tree(r + d, c2):
                     part1 += 1
 
-        # Part 2
         for r2 in range(r + 1, R):
             for c2 in range(c + 1, C):
                 if is_tree(r2, c2):

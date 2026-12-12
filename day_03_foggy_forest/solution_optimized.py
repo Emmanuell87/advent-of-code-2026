@@ -11,7 +11,6 @@ by_row = defaultdict(list)
 for r, c in trees:
     by_row[r].append(c)
 
-# Part 1
 part1 = 0
 for r, cols in by_row.items():
     for i, c1 in enumerate(cols):
@@ -20,7 +19,6 @@ for r, cols in by_row.items():
             if (r + d, c1) in tree_set and (r + d, c2) in tree_set:
                 part1 += 1
 
-# Part 2
 part2 = 0
 for r1, c1 in trees:
     for r2, c2 in trees:
